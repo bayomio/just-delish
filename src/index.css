@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-orange: #E8611A;
+  --color-dark-red: #8B1A1A;
+  --color-flame: #C4371B;
+  --color-cream: #FFF8F0;
+  --color-dark: #1A1A1A;
+  --color-warm-gray: #F5F0EB;
+  --font-display: 'Playfair Display', serif;
+  --font-sans: 'Inter', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-dark);
+  background: #fff;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float 5s ease-in-out infinite;
+  animation-delay: -1s;
+}
+
+.animate-float-delayed-2 {
+  animation: float 5s ease-in-out infinite;
+  animation-delay: -3s;
+}
+
+.menu-categories::-webkit-scrollbar {
+  height: 4px;
+}
+.menu-categories::-webkit-scrollbar-thumb {
+  background: var(--color-orange);
+  border-radius: 4px;
+}

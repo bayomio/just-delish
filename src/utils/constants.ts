@@ -1,0 +1,2 @@
+export const WHATSAPP_NUMBER = '2348149613445';
+export const WHATSAPP_DISPLAY = '0814 961 3445';
