@@ -1,4 +1,4 @@
-import { Facebook, Instagram, Twitter, ShoppingCart } from 'lucide-react';
+import { Facebook, Instagram, Twitter, ShoppingBag } from 'lucide-react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { scrollToSection } from '../../utils/scrollToSection';
 
@@ -14,7 +14,7 @@ export default function Footer() {
   return (
     <footer className="bg-dark text-white pt-16 pb-8 px-8">
       <div className="max-w-[1200px] mx-auto">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr] gap-12 mb-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr] gap-12 mb-12">
           <div>
             <img src="/images/logo.png" alt="Just Delish" className="h-[50px] mb-4 brightness-0 invert" />
             <p className="text-white/60 text-sm leading-relaxed max-w-[300px]">
@@ -28,12 +28,7 @@ export default function Footer() {
             <button onClick={() => handleNav('reviews')} className="block text-white/50 no-underline mb-3 text-sm hover:text-orange transition-colors bg-transparent border-none cursor-pointer p-0">Reviews</button>
             <button onClick={() => handleNav('contact')} className="block text-white/50 no-underline mb-3 text-sm hover:text-orange transition-colors bg-transparent border-none cursor-pointer p-0">Contact</button>
           </div>
-          <div>
-            <h4 className="text-sm uppercase tracking-widest mb-5 text-white/90">Popular</h4>
-            <button onClick={() => handleNav('menu')} className="block text-white/50 no-underline mb-3 text-sm hover:text-orange transition-colors bg-transparent border-none cursor-pointer p-0">Jollof Rice</button>
-            <button onClick={() => handleNav('menu')} className="block text-white/50 no-underline mb-3 text-sm hover:text-orange transition-colors bg-transparent border-none cursor-pointer p-0">Egusi Soup</button>
-            <button onClick={() => handleNav('menu')} className="block text-white/50 no-underline mb-3 text-sm hover:text-orange transition-colors bg-transparent border-none cursor-pointer p-0">Catfish Pepper Soup</button>
-          </div>
+
           <div>
             <h4 className="text-sm uppercase tracking-widest mb-5 text-white/90">Connect</h4>
             <a href="https://www.facebook.com/justdelishng/" target="_blank" rel="noopener noreferrer" className="block text-white/50 no-underline mb-3 text-sm hover:text-orange transition-colors">Facebook</a>
@@ -54,7 +49,7 @@ export default function Footer() {
               <Twitter size={18} />
             </a>
             <a href="https://glovoapp.com/en/ng/lagos/stores/just-delish-restaurant-los" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-white hover:bg-orange transition-colors" aria-label="Order Online">
-              <ShoppingCart size={18} />
+              <ShoppingBag size={18} />
             </a>
           </div>
         </div>

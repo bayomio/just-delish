@@ -1,5 +1,6 @@
 const reviews = [
   {
+    id: 'review-muna',
     stars: 5,
     text: '"The customer service is top notch and the food here is superb. I highly recommend."',
     name: 'Muna Oyoh',
@@ -7,6 +8,7 @@ const reviews = [
     initial: 'M',
   },
   {
+    id: 'review-oby',
     stars: 5,
     text: '"Beautiful and serene place, nice food and friendly staff, their Afang is super!"',
     name: 'Oby Efobi',
@@ -14,6 +16,7 @@ const reviews = [
     initial: 'O',
   },
   {
+    id: 'review-omonike',
     stars: 5,
     text: '"The kids can eat there, and the environment is friendly. Great spot for family dining."',
     name: 'Omonike Adetimehin',
@@ -34,7 +37,7 @@ export default function Testimonials() {
       </div>
       <div className="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-[repeat(auto-fill,minmax(300px,1fr))] gap-8">
         {reviews.map((r) => (
-          <div key={r.name} className="bg-white rounded-2xl p-8 shadow-[0_5px_20px_rgba(0,0,0,0.04)]">
+          <div key={r.id} className="bg-white rounded-2xl p-8 shadow-[0_5px_20px_rgba(0,0,0,0.04)]">
             <div className="text-amber-400 text-lg mb-4">
               {'★'.repeat(r.stars)}
             </div>

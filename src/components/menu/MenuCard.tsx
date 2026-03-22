@@ -55,9 +55,9 @@ export default function MenuCard({ item }: Props) {
             </button>
             <span className="text-sm font-bold w-5 text-center">{qty}</span>
             <button
-              onClick={() => addItem(item)}
+              onClick={() => updateQuantity(item.id, qty + 1)}
               className="w-7 h-7 rounded-full bg-orange text-white flex items-center justify-center hover:bg-flame transition-colors border-none cursor-pointer"
-              aria-label="Increase quantity"
+              aria-label={`Increase ${item.name} quantity`}
             >
               <Plus size={14} />
             </button>

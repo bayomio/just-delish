@@ -21,8 +21,8 @@ export default function Hero() {
           </div>
         </div>
         <div className="relative hidden md:flex justify-center items-center">
-          <div className="w-[420px] h-[420px] bg-white rounded-full flex items-center justify-center shadow-[0_30px_80px_rgba(232,97,26,0.15)] animate-float">
-            <img src="/images/logo.png" alt="Just Delish Logo" className="w-[280px]" />
+          <div className="w-[420px] h-[420px] bg-white rounded-full flex items-center justify-center shadow-[0_30px_80px_rgba(232,97,26,0.15)] animate-float overflow-hidden">
+            <img src="/images/hero-food.jpg" alt="Just Delish restaurant food spread" className="w-full h-full object-cover" />
           </div>
           <div className="flex absolute top-[10%] right-[-10%] bg-white rounded-2xl px-4 py-3 shadow-[0_10px_40px_rgba(0,0,0,0.1)] items-center gap-3 animate-float-delayed">
             <img src="/images/menu/35a6fd8d-d103-421d-bbb0-2c0119ba5af7.jpg" alt="Jollof Spaghetti and Turkey" className="w-12 h-12 rounded-xl object-cover" />

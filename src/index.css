@@ -10,6 +10,14 @@
   --color-warm-gray: #F5F0EB;
   --font-display: 'Playfair Display', serif;
   --font-sans: 'Inter', sans-serif;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-float-delayed: float 5s ease-in-out infinite -1s;
+  --animate-float-delayed-2: float 5s ease-in-out infinite -3s;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
 }
 
 html {
@@ -26,25 +34,6 @@ body {
 
 #root {
   min-height: 100vh;
-}
-
-@keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-15px); }
-}
-
-.animate-float {
-  animation: float 6s ease-in-out infinite;
-}
-
-.animate-float-delayed {
-  animation: float 5s ease-in-out infinite;
-  animation-delay: -1s;
-}
-
-.animate-float-delayed-2 {
-  animation: float 5s ease-in-out infinite;
-  animation-delay: -3s;
 }
 
 .menu-categories::-webkit-scrollbar {

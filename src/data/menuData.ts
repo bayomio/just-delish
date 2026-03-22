@@ -1,5 +1,21 @@
 import { MenuItem } from '../types';
 
+/**
+ * Menu items for Just Delish.
+ *
+ * NOTE: Some items share the same image because unique photos aren't available
+ * for every dish yet. Duplicated image paths are intentional for now — consider
+ * replacing with distinct photos as they become available.
+ *
+ * Shared images (by hash prefix):
+ *   e847... (amala) → amala-ewedu-gbegiri-assorted, amala-ewedu-gbegiri, amala-two-wraps
+ *   1161... (fried rice) → fried-rice-1-pack, fried-rice-chicken-salad, fried-rice-chicken-salad-2
+ *   a24f... (noodles) → mix-spicy-veggy-noodles-goat, spicy-spaghetti-veggies
+ *   a333... (beans) → beans-corn, porridge-beans
+ *   f6eb... (indomie) → indomie-egg-sauce, spicy-noodles-beef-egg
+ *   5fe9... (ewa agoyin) → ewa-agoyin-plantain-fish, ewagoyin-yam-plantain-zobo
+ *   And several others within swallows and protein categories.
+ */
 export const menuData: MenuItem[] = [
   // Main Dishes
   { id: 'village-rice-beef-ponmo-fish', name: 'Village Rice with Beef, Ponmo & Fish', description: 'Village rice cooked with beef, ponmo and fish', price: 5600, category: 'main', image: '/images/menu/459645aa80f1c700599654925dbdd06d578860988d6055f170029253980ea40e.jpg' },

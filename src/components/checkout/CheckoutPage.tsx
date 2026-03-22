@@ -31,13 +31,13 @@ export default function CheckoutPage() {
     if (!form.email.trim()) errs.email = 'Email address is required';
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) errs.email = 'Invalid email address';
     if (!form.phoneNumber.trim()) errs.phoneNumber = 'Phone number is required';
-    else if (!/^(\+234|0)[789]\d{9}$/.test(form.phoneNumber.replace(/\s/g, ''))) errs.phoneNumber = 'Enter a valid Nigerian phone number';
+    else if (!/^(\+234|0)\d{10}$/.test(form.phoneNumber.replace(/\s/g, ''))) errs.phoneNumber = 'Enter a valid Nigerian phone number';
     if (!form.deliveryAddress.trim()) errs.deliveryAddress = 'Delivery address is required';
     setErrors(errs);
     return Object.keys(errs).length === 0;
   };
 
-  const handleSubmit = async (e: FormEvent) => {
+  const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
     if (!validate()) return;
     if (items.length === 0) {

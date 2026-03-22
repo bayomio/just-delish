@@ -2,10 +2,14 @@ export default function About() {
   return (
     <section className="py-24 px-8 bg-cream" id="about">
       <div className="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
-        <div className="rounded-2xl overflow-hidden aspect-[4/3] bg-gradient-to-br from-orange to-flame flex items-center justify-center">
-          <div className="text-white font-display text-5xl font-bold text-center p-8 leading-snug">
-            Made with<br />Love &<br />Passion
-          </div>
+        <div className="rounded-2xl overflow-hidden aspect-[4/3] relative">
+          <img
+            src="/images/about-restaurant.jpg"
+            alt="Just Delish restaurant interior"
+            className="w-full h-full object-cover"
+            loading="lazy"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-orange/40 to-transparent" />
         </div>
         <div>
           <div className="mb-0">

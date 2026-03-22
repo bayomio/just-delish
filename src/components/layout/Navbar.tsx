@@ -18,11 +18,17 @@ export default function Navbar() {
 
   useEffect(() => {
     if (!mobileOpen) return;
+
+    document.body.style.overflow = 'hidden';
+
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setMobileOpen(false);
     };
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+    return () => {
+      document.body.style.overflow = '';
+      window.removeEventListener('keydown', onKey);
+    };
   }, [mobileOpen]);
 
   return (
@@ -43,11 +49,20 @@ export default function Navbar() {
           <span className={`block w-[25px] h-[2px] bg-dark transition-all duration-300 ${mobileOpen ? '-translate-y-[8px] -rotate-45' : 'my-[6px]'}`} />
         </button>
 
+        {/* Mobile overlay for click-outside-to-close */}
+        {mobileOpen && (
+          <div
+            className="fixed inset-0 top-[66px] bg-black/30 z-40 md:hidden"
+            onClick={() => setMobileOpen(false)}
+            aria-hidden="true"
+          />
+        )}
+
         <ul className={`
           flex items-center gap-8 list-none
           md:flex
           ${mobileOpen
-            ? 'flex flex-col absolute top-full left-0 right-0 bg-white p-6 shadow-lg gap-4'
+            ? 'flex flex-col absolute top-full left-0 right-0 bg-white p-6 shadow-lg gap-4 z-50'
             : 'hidden md:flex'
           }
         `}>

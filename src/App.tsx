@@ -3,6 +3,7 @@ import { Toaster } from 'react-hot-toast';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import CartDrawer from './components/cart/CartDrawer';
+import FloatingCartButton from './components/cart/FloatingCartButton';
 import Hero from './components/sections/Hero';
 import About from './components/sections/About';
 import Menu from './components/sections/Menu';
@@ -48,6 +49,7 @@ export default function App() {
       }} />
       <Navbar />
       <CartDrawer />
+      <FloatingCartButton />
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/checkout" element={<CheckoutPage />} />
