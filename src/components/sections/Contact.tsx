@@ -42,7 +42,7 @@ export default function Contact() {
             <div>
               <h4 className="font-semibold mb-1">Location</h4>
               <p className="text-gray-500 text-sm leading-relaxed">
-                <a href="https://www.google.com/maps/search/50+Diya+Street+Gbagada+Lagos" target="_blank" rel="noopener noreferrer" className="text-inherit no-underline border-b border-orange">
+                <a href="https://maps.app.goo.gl/ksKBrk16ccWXksBi8" target="_blank" rel="noopener noreferrer" className="text-inherit no-underline border-b border-orange">
                   50, Diya Street, Gbagada, LAGOS
                 </a>
               </p>
